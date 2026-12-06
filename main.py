@@ -1,8 +1,6 @@
 import streamlit as st
-from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 
-load_dotenv()
 chat_model = ChatOpenAI()
 
 st.title("인공지능 시인")
