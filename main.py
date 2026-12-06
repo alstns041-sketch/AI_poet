@@ -1,7 +1,7 @@
 import streamlit as st
 from langchain_google_genai import ChatGoogleGenerativeAI
 
-chat_model = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
+chat_model = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
 
 st.title("인공지능 시인")
 subject = st.text_input("시의 주제를 입력해주세요.")
